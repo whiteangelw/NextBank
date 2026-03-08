@@ -1,0 +1,17 @@
+## Visual Studio 2022/.NET Core
+[Bb]in/
+[Obj]/
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+
+## OS Files
+.DS_Store
+Thumbs.db
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
